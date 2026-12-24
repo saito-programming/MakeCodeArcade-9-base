@@ -2,7 +2,7 @@
 
 ### 1. PNGファイルのダウンロード
 1. [arcade-MakeCodeArcade-9-1.png](https://github.com/saito-programming/MakeCodeArcade-9-base/blob/master/arcade-MakeCodeArcade-9-1.png) を開きます。
-2. 画面右上の **Download raw file**（ダウンロードアイコン）をクリックして、`arcade-MakeCodeArcade-9-1.png` をパソコンに保存します。
+2. 画面右上の **Download raw file**（ダウンロードアイコン）をクリックして、`arcade-MakeCodeArcade-9-1.png` をパソコンに保存します。  
    ※ 画像を右クリックして保存するとデータが壊れて読み込めなくなる場合があるため、必ずダウンロードボタンから保存してください。
 
 ### 2. MakeCode Arcade への読み込み
